@@ -5,7 +5,6 @@ from torch.utils.data import DataLoader, TensorDataset, random_split
 import torch.nn as nn
 import unet_attention
 from tqdm import tqdm
-import matplotlib.pyplot as plt
 import dataclean
 
 

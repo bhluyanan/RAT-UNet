@@ -1,10 +1,7 @@
-import numpy as np
 import torch
-from torch.utils.data import DataLoader, TensorDataset, random_split
 import torch.nn as nn
-import torch.optim as optim
-import os
-# UNet 网络定义
+
+# UNet
 class UNet(nn.Module):
     def __init__(self, in_channels=6, out_channels=2):
         super(UNet, self).__init__()
